@@ -1,0 +1,4 @@
+pypdf==4.0.1
+Pillow==10.1.0
+pdf2image==1.16.3
+
